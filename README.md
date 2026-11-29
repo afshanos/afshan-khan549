@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> In order to carry a positive action, we must develop here a positive vision. — *Dalai Lama*
+> Empty yourself of everything - let the mind become still. — *Lao Tzu*
 
 <!-- QUOTE-END -->
 <!--
