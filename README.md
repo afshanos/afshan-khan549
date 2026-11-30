@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Empty yourself of everything - let the mind become still. — *Lao Tzu*
+> Champions keep playing until they get it right. — *Billie Jean King*
 
 <!-- QUOTE-END -->
 <!--
