@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Champions keep playing until they get it right. — *Billie Jean King*
+> What would life be if we had no courage to attempt anything? — *Vincent van Gogh*
 
 <!-- QUOTE-END -->
 <!--
