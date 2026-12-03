@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> What would life be if we had no courage to attempt anything? — *Vincent van Gogh*
+> Our attitude toward life determines life's attitude towards us. — *Earl Nightingale*
 
 <!-- QUOTE-END -->
 <!--
