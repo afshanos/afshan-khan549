@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Our attitude toward life determines life's attitude towards us. — *Earl Nightingale*
+> Zen insists that the whole trouble is just our failure to realize that there is no problem. — *Bruce Lee*
 
 <!-- QUOTE-END -->
 <!--
