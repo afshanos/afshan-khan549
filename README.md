@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Zen insists that the whole trouble is just our failure to realize that there is no problem. — *Bruce Lee*
+> Our happiness depends on the habit of mind we cultivate. — *Norman Vincent Peale*
 
 <!-- QUOTE-END -->
 <!--
