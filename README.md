@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Our happiness depends on the habit of mind we cultivate. — *Norman Vincent Peale*
+> The opportunity of defeating the enemy is provided by the enemy himself. — *Sun Tzu*
 
 <!-- QUOTE-END -->
 <!--
