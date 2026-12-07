@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> The opportunity of defeating the enemy is provided by the enemy himself. — *Sun Tzu*
+> Confidence is contagious. So is lack of confidence. — *Vince Lombardi*
 
 <!-- QUOTE-END -->
 <!--
