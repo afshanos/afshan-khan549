@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Confidence is contagious. So is lack of confidence. — *Vince Lombardi*
+> Your mind is infinite, it's your doubts that are limiting. — *Robert Kiyosaki*
 
 <!-- QUOTE-END -->
 <!--
