@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Your mind is infinite, it's your doubts that are limiting. — *Robert Kiyosaki*
+> It is well known that those who do not trust themselves never trust others. — *Alfred Adler*
 
 <!-- QUOTE-END -->
 <!--
