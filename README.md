@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> It is well known that those who do not trust themselves never trust others. — *Alfred Adler*
+> If you aim at nothing, you will hit it every time. — *Zig Ziglar*
 
 <!-- QUOTE-END -->
 <!--
