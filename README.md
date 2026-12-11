@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> If you aim at nothing, you will hit it every time. — *Zig Ziglar*
+> You have within you right now, everything you need to deal with whatever the world can throw at you. — *Brian Tracy*
 
 <!-- QUOTE-END -->
 <!--
