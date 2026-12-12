@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> You have within you right now, everything you need to deal with whatever the world can throw at you. — *Brian Tracy*
+> You will have bad times, but they will always wake you up to the stuff you weren't paying attention to. — *Robin Williams*
 
 <!-- QUOTE-END -->
 <!--
