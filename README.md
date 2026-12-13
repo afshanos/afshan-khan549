@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> You will have bad times, but they will always wake you up to the stuff you weren't paying attention to. — *Robin Williams*
+> Don't let the silly little dramas of each day get you down. For you are here to do great things. — *Ralph Marston*
 
 <!-- QUOTE-END -->
 <!--
