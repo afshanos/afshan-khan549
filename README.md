@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Don't let the silly little dramas of each day get you down. For you are here to do great things. — *Ralph Marston*
+> Peace is not the absence of conflict, but the ability to cope with it. — *Unknown*
 
 <!-- QUOTE-END -->
 <!--
