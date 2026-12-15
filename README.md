@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Peace is not the absence of conflict, but the ability to cope with it. — *Unknown*
+> We must not cease from exploration. And the end of all our exploring will be to arrive where we began and to know the place for the first time. — *T.S. Eliot*
 
 <!-- QUOTE-END -->
 <!--
