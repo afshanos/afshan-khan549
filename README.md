@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> We must not cease from exploration. And the end of all our exploring will be to arrive where we began and to know the place for the first time. — *T.S. Eliot*
+> Great ones are willing to get burned time and again as they sharpen their swords in the fire. — *Josh Waitzkin*
 
 <!-- QUOTE-END -->
 <!--
