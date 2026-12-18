@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Great ones are willing to get burned time and again as they sharpen their swords in the fire. — *Josh Waitzkin*
+> If you want things to be different, perhaps the answer is to become different yourself. — *Norman Vincent Peale*
 
 <!-- QUOTE-END -->
 <!--
