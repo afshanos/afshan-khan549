@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> If you want things to be different, perhaps the answer is to become different yourself. — *Norman Vincent Peale*
+> The more one judges, the less one loves. — *Honore de Balzac*
 
 <!-- QUOTE-END -->
 <!--
