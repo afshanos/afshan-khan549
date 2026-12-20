@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> The more one judges, the less one loves. — *Honore de Balzac*
+> Obstacles can't stop you. Problems can't stop you. Most of all, other people can't stop you. Only you can stop you. — *Jeffrey Gitomer*
 
 <!-- QUOTE-END -->
 <!--
