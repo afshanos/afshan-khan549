@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> There are no mistakes in life, only lessons. — *Robin Sharma*
+> Become the kind of leader that people would follow voluntarily, even if you had no title or position. — *Brian Tracy*
 
 <!-- QUOTE-END -->
 <!--
