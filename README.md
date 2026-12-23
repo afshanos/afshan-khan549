@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Become the kind of leader that people would follow voluntarily, even if you had no title or position. — *Brian Tracy*
+> The biggest and only critic lives in your perception of people's perception of you rather than people's perception of you. — *Criss Jami*
 
 <!-- QUOTE-END -->
 <!--
