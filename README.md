@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> The biggest and only critic lives in your perception of people's perception of you rather than people's perception of you. — *Criss Jami*
+> To the world you may be one person; but to one person you may be the world. — *Dr. Seuss*
 
 <!-- QUOTE-END -->
 <!--
