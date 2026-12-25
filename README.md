@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> To the world you may be one person; but to one person you may be the world. — *Dr. Seuss*
+> Every defeat, every heartbreak every loss, contains its own seed, its own lesson on how to improve your performance the next time. — *Og Mandino*
 
 <!-- QUOTE-END -->
 <!--
