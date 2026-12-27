@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> A single dream is more powerful than a thousand realities. — *J.R.R. Tolkien*
+> People acting together as a group can accomplish things which no individual acting alone could ever hope to bring about. — *Franklin D. Roosevelt*
 
 <!-- QUOTE-END -->
 <!--
