@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> People acting together as a group can accomplish things which no individual acting alone could ever hope to bring about. — *Franklin D. Roosevelt*
+> Your conscience is the measure of the honesty of your selfishness. Listen to it carefully. — *Richard Bach*
 
 <!-- QUOTE-END -->
 <!--
