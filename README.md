@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Your conscience is the measure of the honesty of your selfishness. Listen to it carefully. — *Richard Bach*
+> One beam, no matter how big, cannot support an entire house on its own. — *Chinese Proverb*
 
 <!-- QUOTE-END -->
 <!--
