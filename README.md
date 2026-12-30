@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> One beam, no matter how big, cannot support an entire house on its own. — *Chinese Proverb*
+> Focus on how far you have come in life rather than looking at the accomplishments of others. — *Lolly Daskal*
 
 <!-- QUOTE-END -->
 <!--
