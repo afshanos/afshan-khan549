@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Focus on how far you have come in life rather than looking at the accomplishments of others. — *Lolly Daskal*
+> The ones who are crazy enough to think they can change the world, are the ones that do. — *Steve Jobs*
 
 <!-- QUOTE-END -->
 <!--
