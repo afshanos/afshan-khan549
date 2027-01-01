@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> The ones who are crazy enough to think they can change the world, are the ones that do. — *Steve Jobs*
+> Tis not too late to seek a newer world. — *Heraclitus*
 
 <!-- QUOTE-END -->
 <!--
