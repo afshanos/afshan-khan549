@@ -2,7 +2,7 @@
 <!-- QUOTE-START -->
 ### 💬 Quote of the Day
 
-> Tis not too late to seek a newer world. — *Heraclitus*
+> Have the fearless attitude of a hero and the loving heart of a child. — *Soyen Shaku*
 
 <!-- QUOTE-END -->
 <!--
